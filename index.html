@@ -527,7 +527,7 @@ html{overflow-y:scroll;scrollbar-gutter:stable}
 @keyframes slinr{from{opacity:0}to{opacity:1}}
 @keyframes slout{from{opacity:1}to{opacity:1}}
 @keyframes sloutr{from{opacity:1}to{opacity:1}}
-.sli img{position:absolute;left:calc((1 - var(--z,1.2))*50%);top:calc((1 - var(--z,1.2))*50%);width:calc(var(--z,1.2)*100%);height:calc(var(--z,1.2)*100%);object-fit:cover;display:block;pointer-events:none}
+.sli img{position:absolute;left:calc((1 - var(--z,1.2))*50%);top:calc((1 - var(--z,1.2))*50%);width:calc(var(--z,1.2)*100%);height:calc(var(--z,1.2)*100%);max-width:none;object-fit:cover;display:block;pointer-events:none}
 .sli.on img{animation:slpan var(--pd,9s) linear forwards}
 .sli.r.on img{animation-name:slpanr}
 @keyframes slpan{from{transform:translateX(calc(var(--d,0px)*-1))}to{transform:translateX(var(--d,0px))}}
